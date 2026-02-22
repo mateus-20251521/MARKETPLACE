@@ -4,16 +4,24 @@
  */
 package marketplace;
 
+import java.util.ArrayList;
+
+
+
 /**
  *
  * @author IFBA
  */
 public class TELACRIAR extends javax.swing.JFrame {
+    private TELACRIAR view;
+    ArrayList<Usuario> usuarios = new ArrayList<>();
+
 
     /**
      * Creates new form TELACRIAR
      */
     public TELACRIAR() {
+        this.view = view;
         initComponents();
     }
 
@@ -30,26 +38,26 @@ public class TELACRIAR extends javax.swing.JFrame {
         jLabel1 = new javax.swing.JLabel();
         jLabel3 = new javax.swing.JLabel();
         jScrollPane2 = new javax.swing.JScrollPane();
-        jTextPane2 = new javax.swing.JTextPane();
+        txtnome = new javax.swing.JTextPane();
         jLabel5 = new javax.swing.JLabel();
         jScrollPane3 = new javax.swing.JScrollPane();
-        jTextPane3 = new javax.swing.JTextPane();
+        txtendereco = new javax.swing.JTextPane();
         jLabel6 = new javax.swing.JLabel();
         jLabel7 = new javax.swing.JLabel();
         jLabel8 = new javax.swing.JLabel();
         jScrollPane6 = new javax.swing.JScrollPane();
-        jTextPane6 = new javax.swing.JTextPane();
+        txtcpf = new javax.swing.JTextPane();
         jLabel10 = new javax.swing.JLabel();
         jLabel13 = new javax.swing.JLabel();
         jScrollPane7 = new javax.swing.JScrollPane();
-        jTextPane7 = new javax.swing.JTextPane();
+        txtsenha = new javax.swing.JTextPane();
         jScrollPane8 = new javax.swing.JScrollPane();
-        jTextPane8 = new javax.swing.JTextPane();
+        txtemail = new javax.swing.JTextPane();
         jLabel9 = new javax.swing.JLabel();
         jScrollPane9 = new javax.swing.JScrollPane();
-        jTextPane9 = new javax.swing.JTextPane();
-        jButton3 = new javax.swing.JButton();
-        jButton6 = new javax.swing.JButton();
+        txttelefone = new javax.swing.JTextPane();
+        btnvoltar = new javax.swing.JButton();
+        btncriar = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setCursor(new java.awt.Cursor(java.awt.Cursor.DEFAULT_CURSOR));
@@ -85,13 +93,13 @@ public class TELACRIAR extends javax.swing.JFrame {
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
-        jScrollPane2.setViewportView(jTextPane2);
+        jScrollPane2.setViewportView(txtnome);
 
         jLabel5.setFont(new java.awt.Font("Segoe UI Black", 0, 14)); // NOI18N
         jLabel5.setForeground(new java.awt.Color(255, 121, 0));
         jLabel5.setText("CPF:");
 
-        jScrollPane3.setViewportView(jTextPane3);
+        jScrollPane3.setViewportView(txtendereco);
 
         jLabel6.setFont(new java.awt.Font("Segoe UI Black", 0, 14)); // NOI18N
         jLabel6.setForeground(new java.awt.Color(255, 121, 0));
@@ -105,7 +113,7 @@ public class TELACRIAR extends javax.swing.JFrame {
         jLabel8.setForeground(new java.awt.Color(255, 121, 0));
         jLabel8.setText("Endereço:");
 
-        jScrollPane6.setViewportView(jTextPane6);
+        jScrollPane6.setViewportView(txtcpf);
 
         jLabel10.setFont(new java.awt.Font("Segoe UI Black", 0, 14)); // NOI18N
         jLabel10.setForeground(new java.awt.Color(255, 121, 0));
@@ -114,35 +122,35 @@ public class TELACRIAR extends javax.swing.JFrame {
         jLabel13.setFont(new java.awt.Font("Segoe UI Black", 0, 14)); // NOI18N
         jLabel13.setForeground(new java.awt.Color(255, 121, 0));
 
-        jScrollPane7.setViewportView(jTextPane7);
+        jScrollPane7.setViewportView(txtsenha);
 
-        jScrollPane8.setViewportView(jTextPane8);
+        jScrollPane8.setViewportView(txtemail);
 
         jLabel9.setFont(new java.awt.Font("Segoe UI Black", 0, 14)); // NOI18N
         jLabel9.setForeground(new java.awt.Color(255, 121, 0));
         jLabel9.setText("Telefone");
 
-        jScrollPane9.setViewportView(jTextPane9);
+        jScrollPane9.setViewportView(txttelefone);
 
-        jButton3.setBackground(new java.awt.Color(249, 247, 243));
-        jButton3.setFont(new java.awt.Font("Segoe UI Black", 0, 14)); // NOI18N
-        jButton3.setForeground(new java.awt.Color(255, 121, 0));
-        jButton3.setText("Voltar");
-        jButton3.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
-        jButton3.addActionListener(new java.awt.event.ActionListener() {
+        btnvoltar.setBackground(new java.awt.Color(249, 247, 243));
+        btnvoltar.setFont(new java.awt.Font("Segoe UI Black", 0, 14)); // NOI18N
+        btnvoltar.setForeground(new java.awt.Color(255, 121, 0));
+        btnvoltar.setText("Voltar");
+        btnvoltar.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnvoltar.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton3ActionPerformed(evt);
+                btnvoltarActionPerformed(evt);
             }
         });
 
-        jButton6.setBackground(new java.awt.Color(255, 121, 0));
-        jButton6.setFont(new java.awt.Font("Segoe UI Black", 0, 14)); // NOI18N
-        jButton6.setForeground(new java.awt.Color(249, 247, 243));
-        jButton6.setText("Comprar");
-        jButton6.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
-        jButton6.addActionListener(new java.awt.event.ActionListener() {
+        btncriar.setBackground(new java.awt.Color(255, 121, 0));
+        btncriar.setFont(new java.awt.Font("Segoe UI Black", 0, 14)); // NOI18N
+        btncriar.setForeground(new java.awt.Color(249, 247, 243));
+        btncriar.setText("Criar");
+        btncriar.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btncriar.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButton6ActionPerformed(evt);
+                btncriarActionPerformed(evt);
             }
         });
 
@@ -179,10 +187,10 @@ public class TELACRIAR extends javax.swing.JFrame {
                                     .addComponent(jScrollPane9, javax.swing.GroupLayout.PREFERRED_SIZE, 289, javax.swing.GroupLayout.PREFERRED_SIZE)
                                     .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)))
                             .addGroup(layout.createSequentialGroup()
-                                .addComponent(jButton3, javax.swing.GroupLayout.PREFERRED_SIZE, 215, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(btnvoltar, javax.swing.GroupLayout.PREFERRED_SIZE, 215, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addGap(80, 80, 80)))
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(jButton6, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                            .addComponent(btncriar, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                             .addComponent(jScrollPane8)
                             .addGroup(layout.createSequentialGroup()
                                 .addComponent(jLabel7, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
@@ -219,23 +227,67 @@ public class TELACRIAR extends javax.swing.JFrame {
                 .addComponent(jScrollPane7, javax.swing.GroupLayout.PREFERRED_SIZE, 30, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(11, 11, 11)
                 .addComponent(jLabel13)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 21, Short.MAX_VALUE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 89, Short.MAX_VALUE)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jButton3, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(jButton6, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(btnvoltar, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btncriar, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addContainerGap())
         );
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jButton3ActionPerformed
+    private void btnvoltarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnvoltarActionPerformed
+            LOGIN login = new LOGIN();
+            login.setVisible(true);
+            login.setLocationRelativeTo(null);
+            this.dispose();
+    }//GEN-LAST:event_btnvoltarActionPerformed
 
-    private void jButton6ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton6ActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_jButton6ActionPerformed
+    private void btncriarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btncriarActionPerformed
+        if (txtcpf.getText().trim().isEmpty()) {
+            javax.swing.JOptionPane.showMessageDialog(view, "Preencha o campo de CPF!"); 
+            return;
+        }
+        if (txtnome.getText().trim().isEmpty()) {
+            javax.swing.JOptionPane.showMessageDialog(view, "Preencha o campo de nome!"); 
+            return;
+        }
+        if (txttelefone.getText().trim().isEmpty()) {
+            javax.swing.JOptionPane.showMessageDialog(view, "Preencha o campo de telefone!"); 
+            return;
+        }
+        if (txtendereco.getText().trim().isEmpty()) {
+            javax.swing.JOptionPane.showMessageDialog(view, "Preencha o campo de Endereço!"); 
+            return;
+        }
+        if (txtsenha.getText().trim().isEmpty()) {
+            javax.swing.JOptionPane.showMessageDialog(view, "Informe sua senha!"); 
+            return;
+        }
+        if (txtemail.getText().trim().isEmpty()) {
+            javax.swing.JOptionPane.showMessageDialog(view, "Preencha o campo de email!"); 
+            return;
+        }
+        else {
+            javax.swing.JOptionPane.showMessageDialog(view, "Conta criada com sucesso!");
+            LOGIN login = new LOGIN();
+            login.setVisible(true);
+            login.setLocationRelativeTo(null);
+            this.dispose();
+            Usuario user = new Usuario();
+            user.setNome(txtnome.getText());
+            user.setEmail(txtemail.getText());
+            user.setSenha(txtsenha.getText());
+            user.setCpf(txtcpf.getText());
+            user.setEndereco(txtendereco.getText());
+            usuarios.add(user);
+            
+            
+        }
+        
+        
+    }//GEN-LAST:event_btncriarActionPerformed
 
     /**
      * @param args the command line arguments
@@ -273,8 +325,8 @@ public class TELACRIAR extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton jButton3;
-    private javax.swing.JButton jButton6;
+    private javax.swing.JButton btncriar;
+    private javax.swing.JButton btnvoltar;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel10;
     private javax.swing.JLabel jLabel13;
@@ -291,11 +343,11 @@ public class TELACRIAR extends javax.swing.JFrame {
     private javax.swing.JScrollPane jScrollPane7;
     private javax.swing.JScrollPane jScrollPane8;
     private javax.swing.JScrollPane jScrollPane9;
-    private javax.swing.JTextPane jTextPane2;
-    private javax.swing.JTextPane jTextPane3;
-    private javax.swing.JTextPane jTextPane6;
-    private javax.swing.JTextPane jTextPane7;
-    private javax.swing.JTextPane jTextPane8;
-    private javax.swing.JTextPane jTextPane9;
+    private javax.swing.JTextPane txtcpf;
+    private javax.swing.JTextPane txtemail;
+    private javax.swing.JTextPane txtendereco;
+    private javax.swing.JTextPane txtnome;
+    private javax.swing.JTextPane txtsenha;
+    private javax.swing.JTextPane txttelefone;
     // End of variables declaration//GEN-END:variables
 }

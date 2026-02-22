@@ -3,7 +3,7 @@ package marketplace;
 public class MARKETPLACE {
 
     public static void main(String[] args) {
-        Login login = new Login();
+        LOGIN login = new LOGIN();
         login.setVisible(true);
         login.setLocationRelativeTo(null);
     }
